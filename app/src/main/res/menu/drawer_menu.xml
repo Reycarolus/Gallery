@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group>
+        <item
+            android:id="@+id/it_home"
+            android:icon="@drawable/photo_camera_24dp"
+            android:title="Home"/>
+
+        <item
+            android:id="@+id/it_gallery"
+            android:icon="@drawable/filter_24dp"
+            android:title="Gallery"/>
+
+        <item
+            android:id="@+id/it_slideshow"
+            android:icon="@drawable/animated_images_24dp"
+            android:title="Slideshow"/>
+    </group>
+</menu>
